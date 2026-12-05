@@ -1,0 +1,31 @@
+:root{--bg:#f4f6fa;--card:#fff;--ink:#172033;--mute:#667089;--line:#e3e7ef;--pri:#1f4e9c;--soft:#e8effa;--good:#17794c;--bad:#b3362c}
+*{box-sizing:border-box;margin:0}
+body{font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+.app{display:flex;min-height:100vh}
+aside{width:232px;flex:none;background:#102a56;color:#fff;padding:20px 12px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;overflow:auto}
+aside h1{font-size:17px;line-height:1.3;padding:0 10px}aside>p{font-size:12px;opacity:.7;padding:4px 10px 10px}
+nav a{display:block;color:#cfdaf0;text-decoration:none;padding:8px 10px;border-radius:8px}nav a.on{background:#fff;color:#102a56;font-weight:600}
+nav h4{font-size:11px;text-transform:uppercase;opacity:.55;padding:12px 10px 4px}
+.who{margin-top:auto;padding:14px 10px 0}.who small{display:block;opacity:.7;margin-bottom:8px}
+main{flex:1;min-width:0;padding:26px}h2{font-size:22px;margin-bottom:16px}h3{font-size:15px;margin-bottom:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:16px}.grid .card{margin:0}
+.stat b{display:block;font-size:21px}.stat span,.note,.muted,small{color:var(--mute);font-size:12px}.who small{color:#cfdaf0}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+.scroll{overflow:auto;max-height:520px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{background:var(--soft);position:sticky;top:0;font-size:12px}
+input,select{font:inherit;color:inherit;padding:8px 10px;border:1px solid #c6cedd;border-radius:7px;background:#fff;max-width:100%}
+.btn{display:inline-block;font:inherit;background:var(--pri);color:#fff;border:0;border-radius:7px;padding:7px 13px;cursor:pointer;text-decoration:none}
+.btn.alt{background:var(--soft);color:var(--pri)}.btn.danger{background:#fbeae8;color:var(--bad)}
+.inline{display:inline}.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}.push{margin-left:auto}
+.form{max-width:560px}label{display:block;font-weight:600;margin-bottom:12px}label input,label select{display:block;width:100%;margin-top:4px;font-weight:400}label small{font-weight:400}
+.alert{padding:11px 14px;border-radius:8px;margin-bottom:14px}.alert.ok{background:#e4f4ec;color:var(--good)}.alert.error{background:#fbeae8;color:var(--bad)}.alert ul{padding-left:18px}
+.pager{margin-top:12px;color:var(--mute)}.pager a{display:inline-block;padding:3px 10px;margin-left:4px;border-radius:6px;background:var(--soft);color:var(--pri);text-decoration:none}.pager a.on{background:var(--pri);color:#fff}
+.pair{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.pair select{min-width:300px}
+.bar{display:grid;grid-template-columns:minmax(110px,220px) 1fr 62px;gap:10px;align-items:center;margin:6px 0}.bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:13px;background:var(--pri);border-radius:0 4px 4px 0}.bar em{font-style:normal;text-align:right}
+.tag{display:inline-block;margin-top:10px;padding:3px 12px;border-radius:99px;font-weight:600;color:#fff;background:var(--good)}.tag.no{background:var(--bad)}
+.up{color:var(--good)}.down{color:var(--bad)}
+.auth{display:grid;place-items:center;min-height:100vh;background:#102a56;padding:16px}.login{width:360px;max-width:100%}.login h2{margin:0}.login .note{margin-bottom:18px}.login .btn{width:100%;padding:10px}
+@media(max-width:760px){.app{display:block}aside{width:auto;height:auto;position:static}nav{display:flex;flex-wrap:wrap}nav h4{display:none}.who{margin:0}main{padding:16px}.two{grid-template-columns:1fr}.pair select{min-width:0;width:100%}}
+@media print{aside,.no-print{display:none}.app{display:block}.scroll{overflow:visible;max-height:none}}

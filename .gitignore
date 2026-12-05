@@ -1,0 +1,6 @@
+database/spk_prodi.sql
+.env
+*.log
+*.zip
+.vscode/
+dokumentasi/
